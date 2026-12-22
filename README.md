@@ -27,11 +27,11 @@ Three approaches to Linear Regression are explored:
 
 | File | Description |
 |---|---|
-| `Data preprocessing.ipynb` | Data exploration, cleaning and feature engineering |
-| `Part1.ipynb` | Pure Python implementation |
-| `Part2.ipynb` | NumPy implementation |
-| `Part 3(Final Attempt).ipynb` | Scikit-learn implementation |
-| `Report_level1.pdf` | Project report and analysis |
+| `01_data_preprocessing.ipynb` | Data exploration, cleaning and feature engineering |
+| `02_linear_regression_pure_python.ipynb` | Pure Python implementation |
+| `03_linear_regression_numpy.ipynb` | NumPy implementation |
+| `04_linear_regression_scikit_learn.ipynb` | Scikit-learn implementation |
+| `project_report.pdf` | Project report and analysis |
 
 ## Tech Stack
 
@@ -48,7 +48,7 @@ Three approaches to Linear Regression are explored:
 1. Clone this repository.
 2. Install the required dependencies.
 3. Obtain the original Melbourne Housing dataset (`melb_data.csv`) and place it in the project directory.
-4. Run `Data preprocessing.ipynb` to generate the processed datasets.
+4. Run `01_data_preprocessing.ipynb` to generate the processed datasets.
 5. Run the respective model notebooks.
 
 **Note:** The dataset CSV files are not currently included in this repository.
